@@ -1,0 +1,6 @@
+{
+  "name": "Chennai Super Kings - Whistle Podu",
+  "description": "The official digital fan experience for the Chennai Super Kings, featuring Match Center, latest news, match schedule, ticket bookings, and official fan store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
